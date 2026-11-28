@@ -1,0 +1,52 @@
+[
+  {
+    "id": "BUG-002",
+    "title": "Single product: build, publish and buy: Stopped",
+    "scenario": "Flow: Single product: build, publish and buy\nRun: 03 Oct, 13:09 (npm run single:product)\n\n",
+    "expected": "The flow completes and reaches the Thank You page.",
+    "actual": "⚠️ [CHECKOUT] Checkout failed: Stripe card details did not load within 60s after selecting Stripe.",
+    "severity": "High",
+    "status": "Closed",
+    "flow": "Single product: build, publish and buy",
+    "runId": "2026-10-03T07-39-17-630Z",
+    "url": "",
+    "assignee": "",
+    "issue": "Single product: build, publish and buy did not finish.",
+    "observation": "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ >>> ⏱ MANUAL STEP NOT DONE within 5 min: Finish this checkout by hand [dashboard] Finished with exit code 1",
+    "projectLink": "https://app.flexifunnels.com/projects/wjBBwwPj",
+    "salesLink": "https://2jexp3.flexi-funnels.com/v24nwgpn",
+    "checkoutLink": "",
+    "productName": "QA urJLqX FE",
+    "videoUrl": "",
+    "screenshots": [
+      "bugs/img/1791014102211-e9fhm.jpg"
+    ],
+    "created": 1791014109426,
+    "updated": 1791031972192,
+    "closed": 1791031972192
+  },
+  {
+    "id": "BUG-001",
+    "title": "Build a One-Click funnel and test all 3 buyer paths: Login",
+    "scenario": "Flow: Build a One-Click funnel and test all 3 buyer paths\nRun: 02 Oct, 17:25 (npm run funnel:oneclick)\n\n1. Login ✗ (stopped here)",
+    "expected": "The flow completes and reaches the Thank You page.",
+    "actual": "expect(locator).toBeVisible() failed",
+    "severity": "High",
+    "status": "Closed",
+    "flow": "Build a One-Click funnel and test all 3 buyer paths",
+    "runId": "2026-10-02T11-55-13-014Z",
+    "url": "",
+    "assignee": "",
+    "issue": "Build a One-Click funnel and test all 3 buyer paths stops at \"Login\".",
+    "observation": "expect(locator).toBeVisible() failed  because test credentials were wrong",
+    "projectLink": "",
+    "salesLink": "",
+    "checkoutLink": "",
+    "productName": "",
+    "videoUrl": "",
+    "screenshots": [],
+    "created": 1790950076764,
+    "updated": 1790950184670,
+    "closed": 1790950184670
+  }
+]
